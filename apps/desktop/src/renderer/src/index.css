@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+/* Tailwind v4 默认 prefers-color-scheme，加这一行让我们改用 .dark class 切换 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 暗色模式下 body 默认色 —— 给页面整体打底色，避免 flash */
+html.dark, html.dark body {
+  background-color: #1c1917; /* stone-900 */
+  color: #e7e5e4;            /* stone-200 */
+}

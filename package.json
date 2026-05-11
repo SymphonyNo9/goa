@@ -1,0 +1,22 @@
+{
+  "name": "goa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted Go (围棋) learning AI assistant",
+  "license": "MIT",
+  "packageManager": "pnpm@11.0.9",
+  "engines": {
+    "node": ">=20.10.0",
+    "pnpm": ">=11.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm -C apps/desktop dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "clean": "pnpm -r exec rimraf dist out node_modules/.cache"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "rimraf": "^6.0.1"
+  }
+}

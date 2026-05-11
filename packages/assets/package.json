@@ -1,0 +1,26 @@
+{
+  "name": "@goa/assets",
+  "version": "0.1.0",
+  "private": true,
+  "description": "KataGo binary & network weight download / cache subsystem",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "cli:doctor": "tsx src/cli.ts doctor",
+    "cli:install": "tsx src/cli.ts install"
+  },
+  "dependencies": {
+    "extract-zip": "^2.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
